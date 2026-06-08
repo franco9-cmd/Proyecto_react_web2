@@ -1,4 +1,4 @@
-body{
+﻿body{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -34,7 +34,6 @@ body p button{
     font-size: 3em;
 }
 
-/*HEADER*/
 header{
     background-color: #4f2d34;
     padding: 15px;
@@ -145,7 +144,6 @@ header{
     transform: translateX(0);
 }
 
-
 .elementos{
     display: flex;
     flex-direction: column;
@@ -163,7 +161,6 @@ header{
 .elementos.active{
     transform: translateX(0);
 }
-
 
 .logo{
     color: wheat;
@@ -205,9 +202,6 @@ header{
     right: -10px;
 }
 
-
-
-
 .paginas{
     list-style: none;
     transition: all 0.3s ease;
@@ -224,10 +218,6 @@ header{
     color: rgb(223, 193, 137);
 }
 
-
-
-/*main*/
-/*section espciales*/
 main{
     margin-top: 100px;
     display: flex;
@@ -247,7 +237,6 @@ main{
 .row-especiales .tarjeta img{
     width: 100%;
 }
-
 
 main h1{
     color: brown;
@@ -310,7 +299,6 @@ figure figcaption {
     text-decoration: none;
 }
 
-
 .describcion{
     margin-top: 50px;
 }
@@ -358,7 +346,6 @@ hr{
     text-decoration: none;
 }
 
-
 #visitar{
     background-color: transparent;
     border: solid 2px brown;
@@ -368,8 +355,6 @@ hr{
     text-align: center;
     text-decoration: none;
 }
-
-/*aside*/
 
 aside{
     width: 100%;
@@ -428,7 +413,6 @@ aside h1{
     display: none;
 }
 
-/*footer*/
 footer{
     margin-top: 0;
     background-color: #4f2d34;
@@ -467,7 +451,6 @@ footer .enlaces .sociales{
     gap: 35px;
 }
 
-
 footer .enlaces .sociales .fa-brands{
     color: rgb(216, 187, 187);
     font-size: 30px;
@@ -480,7 +463,6 @@ footer .enlaces .sociales .fa-brands{
     word-spacing: 2px;
 }
 
-/************ESTILOS DE NOSOTROS********/
 .nosotros{
     padding: 0;
     display: flex;
@@ -493,7 +475,6 @@ footer .enlaces .sociales .fa-brands{
     max-width: none;
     width: 100%;
 }
-
 
 .img-nosotros img{
     width: 100%;
@@ -555,10 +536,6 @@ footer .enlaces .sociales .fa-brands{
     text-align: center;
 }
 
-
-/***FIN DE NOSOTROS ***/
-
-/*****COMIENZO DE CONTACTOS*****/
 .contactos{
     width: 100%;
     display: flex;
@@ -583,10 +560,6 @@ footer .enlaces .sociales .fa-brands{
 .imagen-sucursal{
     display: none;
 }
-/*****FIN DE CONTACTOS*****/
-
-
-/*** INICIO DEL CARRITO MODAL**/
 
 .mi-carrito{
     display: none;
@@ -606,7 +579,6 @@ footer .enlaces .sociales .fa-brands{
     display: flex;
 }
 
-/* Contenedor interno del modal */
 .contenido-carrito {
     background-color: white;
     width: 90%;
@@ -661,7 +633,6 @@ footer .enlaces .sociales .fa-brands{
     transform: rotate(-45deg) translate(6px);
 }
 
-/* Contenido del modal */
 .contenido-modal {
     flex: 1;
     display: flex;
@@ -680,7 +651,6 @@ footer .enlaces .sociales .fa-brands{
     flex-direction: column;
     gap: 15px;
 }
-
 
 .opciones #vaciar-carrito{
     letter-spacing: 1px;
@@ -712,9 +682,6 @@ footer .enlaces .sociales .fa-brands{
     font-weight: bold;
 }
 
-
-/*** FIN DEL CARRITO MODAL**/
-
 @media(min-width : 768px){
 
     .elementos{
@@ -726,16 +693,15 @@ footer .enlaces .sociales .fa-brands{
     }
 
     .tamaño {
-    width: 100%; /* Responsivo */
-    margin: 0 auto; /* Centrado */
+    width: 100%; 
+    margin: 0 auto; 
     }
 
     .tamaño .carousel-inner img {
-    height: 500px; /* Altura fija */
-    object-fit: cover; /* Mantiene proporción sin distorsionar */
+    height: 500px; 
+    object-fit: cover; 
     width: 100%;
     }
-
 
     .row-especiales{
         display: flex;
@@ -865,8 +831,7 @@ footer .enlaces .sociales .fa-brands{
         justify-content: space-between;
     }
 
-
-    /******NOSOTROS******/
+    
 
     .img-nosotros img{
         height: 500px;
@@ -901,10 +866,9 @@ footer .enlaces .sociales .fa-brands{
         justify-content: center;
     }
 
-    /***FIN***NOSOTROS****/
+    
 
-
-    /****INICIO DE CONTACTOS*****/
+    
     .contactos{
         width: 100%;
     }
@@ -941,10 +905,9 @@ footer .enlaces .sociales .fa-brands{
         background-color: rgba(255, 255, 255, 0.5);
     }
 
-    /****FIN DE CONTACTOS********/
+    
 
-
-    /***TIENDA**/
+    
     .caja-tienda{
         display: flex;
         flex-wrap: wrap;
@@ -960,14 +923,14 @@ footer .enlaces .sociales .fa-brands{
         height: 300px;
         object-fit: cover;
     }
-    /**FIN TIENDA**/
+    
 
-    /*modal carrito*/
+    
     .opciones button{
         padding: 15px;
         font-size: 20px;
     }
-    /* fin modal carrito*/
+    
 
 }
 
@@ -987,13 +950,10 @@ footer .enlaces .sociales .fa-brands{
         background-color: transparent;
     }
 
-
     .row-especiales .tarjeta img{
         width: 100%;
         height: 300px;
     }
-
-
 
     .pagos{
         display: flex;
@@ -1042,26 +1002,25 @@ footer .enlaces .sociales .fa-brands{
     }
 
     .tamaño {
-    width: 100%; /* Responsivo */
-    margin: 0 auto; /* Centrado */
+    width: 100%; 
+    margin: 0 auto; 
     }
 
     .tamaño .carousel-inner img {
-    height: 600px; /* Altura fija */
-    object-fit: cover; /* Mantiene proporción sin distorsionar */
+    height: 600px; 
+    object-fit: cover; 
     width: 100%;
     }
 
-    /******COMIENZO NOSOTROS****/
+    
 
     .max-nosotros{
         max-width: 1200px;
     }
 
-    /*******FIN DE NOSOTROS********************/
+    
 
-
-    /*INICIO CONTACTOS*/
+    
 
     .direcciones{
         display: flex;
@@ -1084,14 +1043,13 @@ footer .enlaces .sociales .fa-brands{
         object-fit: cover;
     }
 
+    
 
-    /*FIN CONTACTOS*/
-
-    /*TIENDA*/
+    
 
     .caja-tienda .tarjeta{
         width: 30%;
     }
-    /*FIN DE TIENDA*/
+    
 
 }
