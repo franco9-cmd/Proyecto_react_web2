@@ -1,1 +1,1097 @@
-/* styles will be added in Task 2 */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url('../imagenes/fondo.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-top: 80px;
+}
+
+body h1{
+    font-family: "Parisienne", cursive;
+}
+
+body p{
+    font-family: "Source Sans 3",sans-serif;
+}
+
+body p button{
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.caja{
+    width: 100%;
+    max-width: 1200px;
+}
+
+.letra{
+    font-weight: bold;
+    font-size: 3em;
+}
+
+/*HEADER*/
+header{
+    background-color: #4f2d34;
+    padding: 15px;
+
+}
+
+.contenedor{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+}
+
+.hamburguesa{
+    background-color: transparent;
+    color: wheat;
+    font-weight: bold;
+    font-size: 1.7em;
+    border: none;
+    position: relative;
+}
+
+.elementos-nav{
+
+}
+
+#log-inicio{
+    border: none;
+    background-color: transparent;
+    position: relative;
+}
+
+.inicio{
+    display: flex;
+    position: relative;
+}
+
+.formulario{
+    font-family: 'Source sans 3', sans-serif;
+    font-weight: bolder;
+    width: 300px;
+    border-radius: 8px;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color:  #4f2d34;
+    position: absolute;
+    top: 90%;
+    right: -60px;
+    padding: 10px;
+    background-color:white;
+    box-shadow: 1px 1px 15px black;
+    transition: all 0.3s;
+}
+
+#miformulario{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#miformulario input{
+    width: 80%;
+    padding: 5px;
+    border-radius: 8px;
+
+}
+
+#miformulario input:focus{
+    border: #4f2d34;
+    padding: 7px;
+
+}
+
+#miformulario #enviar{
+    background-color: whitesmoke;
+    border: none;
+    color: #4f2d34;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+#miformulario input::placeholder{
+    color: brown;
+
+    font-weight: bold;
+}
+
+#miformulario #enviar:hover{
+    background-color: antiquewhite;
+    transform: scale(1.1);
+    border-radius: 5px;
+}
+
+.formulario.active{
+    display: flex;
+    text-align: center;
+    transform: translateX(0);
+}
+
+
+.elementos{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    position: fixed;
+    top: 80px;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    transform: translateX(-100%);
+    transition: transform 0.3s;
+    z-index: 999;
+}
+
+.elementos.active{
+    transform: translateX(0);
+}
+
+
+.logo{
+    color: wheat;
+    font-weight: bolder;
+    font-size: 25px;
+}
+
+.compras{
+    display: flex;
+    gap: 15px;
+}
+
+.carrito{
+    font-size: 20px;
+    position: relative;
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+
+}
+
+.notificacion {
+    background: #ef4444;
+    width: 20px;
+    height: 20px;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 11px;
+    position: absolute;
+    top: 1px;
+    right: -10px;
+}
+
+
+
+
+.paginas{
+    list-style: none;
+    transition: all 0.3s ease;
+}
+
+.links{
+    text-decoration: none;
+    color: wheat;
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+
+.links:hover{
+    color: rgb(223, 193, 137);
+}
+
+
+
+/*main*/
+/*section espciales*/
+main{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    padding: 0 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+.especiales{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.row-especiales .tarjeta img{
+    width: 100%;
+}
+
+
+main h1{
+    color: brown;
+    font-weight: 400;
+    font-size: 2.8rem;
+    text-align: center;
+}
+
+figure{
+    margin-top: 35px;
+}
+
+figure figcaption {
+    color: brown;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.compra{
+    display: flex;
+    justify-content: space-between;
+}
+
+.precio{
+    color: brown;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.agregar{
+    background-color: brown;
+    color: white;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bolder;
+    letter-spacing: 1px;
+    padding: 8px 25px;
+    cursor: pointer;
+    border: none;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+#ordenar{
+    margin-top: 50px;
+    background-color: brown;
+    border-radius: 8px;
+    color: white;
+    border: none;
+    font-weight: 200;
+    padding: 5px 15px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+
+.describcion{
+    margin-top: 50px;
+}
+
+hr{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    color: saddlebrown;
+    border: 2px solid;
+    border-radius: 8px;
+}
+
+.describcion img{
+    margin-top: 50px;
+}
+
+.describcion video{
+    margin-top: 50px;
+}
+
+.preferencias{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#conocer{
+    display: block;
+    margin-top: 50px;
+    background-color: brown;
+    border-radius: 8px;
+    color: white;
+    border: none;
+    font-weight: 200;
+    padding: 5px 15px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+
+#visitar{
+    background-color: transparent;
+    border: solid 2px brown;
+    border-radius: 8px;
+    color: brown;
+    display: none;
+    text-align: center;
+    text-decoration: none;
+}
+
+/*aside*/
+
+aside{
+    width: 100%;
+    margin-top: 150px;
+    text-align: center;
+}
+
+aside h1{
+    color: brown;
+}
+
+.pagos{
+    width: 100%;
+    background-image: url('../imagenes/fondo2.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    margin-top: 0;
+    margin-bottom: 0;
+    justify-content: center;
+
+}
+
+.pagos-caja{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pagos p{
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+}
+
+.iconos{
+    margin-top: 15px;
+    padding: 5px;
+    width: 50%;
+}
+
+.icon{
+    color: white;
+    font-size: 30px;
+}
+
+.videos{
+    width: 100%;
+}
+
+#pastel_tramisu{
+    display: none;
+}
+
+/*footer*/
+footer{
+    margin-top: 0;
+    background-color: #4f2d34;
+    padding: 30px ;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+footer .enlaces a{
+    color: rgb(216, 187, 187);
+}
+
+footer .enlaces h3{
+    color: wheat;
+}
+
+footer ul{
+    padding: 0%;
+    list-style: none;
+}
+
+footer a{
+    text-decoration: none;
+}
+
+footer a:hover{
+    text-decoration: underline;
+    color: rgb(216, 187, 187);
+}
+
+footer .enlaces .sociales{
+    display: flex;
+    gap: 35px;
+}
+
+
+footer .enlaces .sociales .fa-brands{
+    color: rgb(216, 187, 187);
+    font-size: 30px;
+}
+
+.redes{
+    color: rgb(216, 187, 187);
+    text-align: center;
+    font-size: 12.8px;
+    word-spacing: 2px;
+}
+
+/************ESTILOS DE NOSOTROS********/
+.nosotros{
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.img-nosotros{
+    max-width: none;
+    width: 100%;
+}
+
+
+.img-nosotros img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-top: -50px;
+}
+
+.nosotros h1{
+    margin-top: 50px;
+}
+
+.persona-describ p{
+    font-size: 25px;
+}
+
+.historia{
+    margin-top: 30px;
+    margin: 50px;
+}
+
+.grande{
+    color:brown;
+    font-weight: bolder;
+    font-size: 25px;
+    font-family: "Sourse sans 3",sans-serif;
+}
+
+.equipo{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+.personal{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+}
+
+.personal img{
+    width: 100%;
+
+}
+
+.persona-describ{
+    background-color: rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.persona-describ{
+    padding: 5px;
+    text-align: center;
+}
+
+
+/***FIN DE NOSOTROS ***/
+
+/*****COMIENZO DE CONTACTOS*****/
+.contactos{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+}
+
+.mapa{
+    width: 100%;
+}
+
+.direcciones{
+    margin: 10px;
+}
+
+.direcciones h3, .direcciones p{
+    text-align: center;
+}
+
+.imagen-sucursal{
+    display: none;
+}
+/*****FIN DE CONTACTOS*****/
+
+
+/*** INICIO DEL CARRITO MODAL**/
+
+.mi-carrito{
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mi-carrito.active{
+    display: flex;
+}
+
+/* Contenedor interno del modal */
+.contenido-carrito {
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.cabecera{
+    background-color: brown;
+    color: wheat;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px 10px 0 0;
+}
+
+.cabecera p{
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.cerrar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    border: none;
+    height: 30px;
+    background-color: transparent;
+    padding: 0;
+    cursor: pointer;
+}
+
+.cerrar .line:nth-child(1){
+    width: 100%;
+    height: 4px;
+    background-color: wheat;
+    transform: rotate(45deg) translate(6px);
+}
+
+.cerrar .line:nth-child(2){
+    width: 100%;
+    height: 4px;
+    background-color: wheat;
+    transform: rotate(-45deg) translate(6px);
+}
+
+/* Contenido del modal */
+.contenido-modal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    opacity: 0.5;
+}
+
+.opciones {
+    padding: 20px;
+    border-top: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.opciones #vaciar-carrito{
+    letter-spacing: 1px;
+    background-color: gold;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+
+.opciones #finalizar-compra{
+    letter-spacing: 1px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+
+.calcular{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.calcular #total{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/*** FIN DEL CARRITO MODAL**/
+
+@media(min-width : 768px){
+
+    .elementos{
+        right: 0px;
+    }
+
+    .formulario{
+        right: 0;
+    }
+
+    .tamaño {
+    width: 100%; /* Responsivo */
+    margin: 0 auto; /* Centrado */
+    }
+
+    .tamaño .carousel-inner img {
+    height: 500px; /* Altura fija */
+    object-fit: cover; /* Mantiene proporción sin distorsionar */
+    width: 100%;
+    }
+
+
+    .row-especiales{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .row-especiales .tarjeta{
+        width: 30%;
+    }
+
+    .row-especiales .tarjeta img{
+        width: 100%;
+        height: 200px;
+    }
+
+    .describcion{
+        width: 100%;
+    }
+
+    .describcion-row{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .describcion-row .texto{
+        width: 50%;
+        gap: 25px;
+
+    }
+
+    .izquierda{
+        text-align: start;
+        letter-spacing: 2px;
+        max-width: 45%;
+
+    }
+
+    .img-video{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .img-video img,video{
+        width: 45%;
+    }
+
+    .preferencias{
+        display: flex;
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .preferencias-texto{
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+    }
+
+    .preferencias-productos{
+        width: 65%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .preferencias-productos .tarjeta{
+        width: 30%;
+    }
+
+    .preferencias-productos .tarjeta img{
+        height: 120px;
+    }
+
+    .preferencias-productos .precio{
+        font-size: 15px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .preferencias-productos button{
+        width: 60%;
+        font-size: 10px;
+        padding: 10px 5px;
+    }
+
+    .preferencias-productos .compra{
+        width: 100%;
+    }
+
+    #conocer{
+        display: none;
+    }
+
+    #ordenar{
+        background-color: transparent;
+        border: solid 2px brown;
+        border-radius: 8px;
+        color: brown;
+    }
+
+    #visitar{
+        display: block;
+    }
+
+    #video_dona{
+        display: none;
+    }
+
+    #pastel_tramisu{
+        display: block;
+        height: 500px;
+        object-fit: cover;
+    }
+
+    .footer-contenido{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+
+    /******NOSOTROS******/
+
+    .img-nosotros img{
+        height: 500px;
+    }
+
+    .historia{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .chef-pastel{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .personal{
+        width: 30%;
+    }
+
+    .img-person img{
+        height: 350px;
+        object-fit: cover;
+    }
+
+    .persona-describ{
+        height: 250px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    /***FIN***NOSOTROS****/
+
+
+    /****INICIO DE CONTACTOS*****/
+    .contactos{
+        width: 100%;
+    }
+
+    .caja-contactos{
+        width: 100%;
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .mapa{
+        width: 100%;
+        margin-top: 25px;
+    }
+
+    .direcciones{
+        margin: 0;
+        width: 100%;
+        border-radius: 8px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+
+    }
+
+    .direcciones h3, .direcciones p{
+    text-align: justify;
+    margin-top: 10px;
+    }
+
+    .box-direccion{
+        padding: 7px;
+        width: 30%;
+        background-color: rgba(255, 255, 255, 0.5);
+    }
+
+    /****FIN DE CONTACTOS********/
+
+
+    /***TIENDA**/
+    .caja-tienda{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .caja-tienda .tarjeta{
+        width: 45%;
+    }
+
+    .caja-tienda .tarjeta img{
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+    /**FIN TIENDA**/
+
+    /*modal carrito*/
+    .opciones button{
+        padding: 15px;
+        font-size: 20px;
+    }
+    /* fin modal carrito*/
+
+}
+
+@media(min-width: 1000px){
+    .hamburguesa{
+        display: none;
+    }
+
+    .elementos-nav{
+    }
+
+    .elementos{
+        transform: translateX(0);
+        position: static;
+        display: flex;
+        flex-direction: row;
+        background-color: transparent;
+    }
+
+
+    .row-especiales .tarjeta img{
+        width: 100%;
+        height: 300px;
+    }
+
+
+
+    .pagos{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .pagos-caja{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        max-width: 1200px;
+        justify-content: space-between;
+    }
+
+    .iconos{
+        width: 20%;
+    }
+
+    .footer-contenido{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        max-width: 1200px;
+    }
+
+    .preferencias-productos{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .preferencias-productos .tarjeta img{
+        height: 200px;
+    }
+
+    #video_dona{
+        display: block;
+        width: 100%;
+        height:650px;
+        object-fit: cover;
+    }
+
+    #pastel_tramisu{
+        display: none;
+    }
+
+    .tamaño {
+    width: 100%; /* Responsivo */
+    margin: 0 auto; /* Centrado */
+    }
+
+    .tamaño .carousel-inner img {
+    height: 600px; /* Altura fija */
+    object-fit: cover; /* Mantiene proporción sin distorsionar */
+    width: 100%;
+    }
+
+    /******COMIENZO NOSOTROS****/
+
+    .max-nosotros{
+        max-width: 1200px;
+    }
+
+    /*******FIN DE NOSOTROS********************/
+
+
+    /*INICIO CONTACTOS*/
+
+    .direcciones{
+        display: flex;
+        flex-direction: row;
+        background-color: transparent;
+        gap: 25px;
+        justify-content: space-between;
+    }
+
+    .box-direccion{
+        background-color: rgba(255, 255, 255, 0.5);
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .imagen-sucursal{
+        display: block;
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+
+    /*FIN CONTACTOS*/
+
+    /*TIENDA*/
+
+    .caja-tienda .tarjeta{
+        width: 30%;
+    }
+    /*FIN DE TIENDA*/
+
+}
