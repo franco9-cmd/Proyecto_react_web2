@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import Tarjeta from '../components/Tarjeta'
 import SeccionPagos from '../components/SeccionPagos'
 
-function Inicio({ agregar }) {
+function Inicio({ agregar, carrito }) {
   return (
     <>
       <div
@@ -41,9 +41,9 @@ function Inicio({ agregar }) {
         <section className="especiales caja">
           <h1 className="letra">Nuestros especiales del mes</h1>
           <div className="row-especiales">
-            <Tarjeta id="moosh" imagen="imagenes/moosh.jpg" nombre="Mosh de Fresa" precio={90} agregar={agregar} />
-            <Tarjeta id="pinguino_esp" imagen="imagenes/pastel_pinguino.jpg" nombre="Pastel de chocolate" precio={60} agregar={agregar} />
-            <Tarjeta id="corazon_esp" imagen="imagenes/tortaCorazon.jpg" nombre="Pastel cherry" precio={120} agregar={agregar} />
+            <Tarjeta id="moosh" imagen="imagenes/moosh.jpg" nombre="Mosh de Fresa" precio={90} agregar={agregar} carrito={carrito} />
+            <Tarjeta id="pinguino" imagen="imagenes/pastel_pinguino.jpg" nombre="Pastel de chocolate" precio={60} agregar={agregar} carrito={carrito} />
+            <Tarjeta id="corazon" imagen="imagenes/tortaCorazon.jpg" nombre="Pastel cherry" precio={120} agregar={agregar} carrito={carrito} />
           </div>
           <Link to="/tienda" id="ordenar">ORDENAR EN LINEA</Link>
         </section>
@@ -71,12 +71,12 @@ function Inicio({ agregar }) {
             <Link to="/tienda" id="visitar">VISITAR TIENDA</Link>
           </div>
           <div className="preferencias-productos">
-            <Tarjeta id="pinguino_pref" imagen="imagenes/pastel_pinguino.jpg" nombre="Chocolate" precio={90} agregar={agregar} />
-            <Tarjeta id="strawberry_pref" imagen="imagenes/pastel_strawberry.jpg" nombre="Pastel Strawberry" precio={240} agregar={agregar} />
-            <Tarjeta id="tramisu_pref" imagen="imagenes/pastel_tramisu.jpg" nombre="Pastel Tramisu" precio={100} agregar={agregar} />
-            <Tarjeta id="porcion_pref" imagen="imagenes/porsionPastel.jpg" nombre="Primavera" precio={20} agregar={agregar} />
-            <Tarjeta id="corazon_pref" imagen="imagenes/tortaCorazon.jpg" nombre="Pastel de Fresa" precio={120} agregar={agregar} />
-            <Tarjeta id="hulk_pref" imagen="imagenes/tortaHulk.jpg" nombre="Torta ambiental" precio={280} agregar={agregar} />
+            <Tarjeta id="pinguino" imagen="imagenes/pastel_pinguino.jpg" nombre="Chocolate" precio={90} agregar={agregar} carrito={carrito} />
+            <Tarjeta id="strawberry" imagen="imagenes/pastel_strawberry.jpg" nombre="Pastel Strawberry" precio={240} agregar={agregar} carrito={carrito} />
+            <Tarjeta id="tramisu" imagen="imagenes/pastel_tramisu.jpg" nombre="Pastel Tramisu" precio={100} agregar={agregar} carrito={carrito} />
+            <Tarjeta id="porcion" imagen="imagenes/porsionPastel.jpg" nombre="Primavera" precio={20} agregar={agregar} carrito={carrito} />
+            <Tarjeta id="corazon" imagen="imagenes/tortaCorazon.jpg" nombre="Pastel de Fresa" precio={120} agregar={agregar} carrito={carrito} />
+            <Tarjeta id="hulk" imagen="imagenes/tortaHulk.jpg" nombre="Torta ambiental" precio={280} agregar={agregar} carrito={carrito} />
           </div>
           <Link to="/tienda" id="conocer">CONOCELOS A TODOS</Link>
         </section>

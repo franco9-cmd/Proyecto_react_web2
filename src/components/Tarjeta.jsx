@@ -1,4 +1,6 @@
-function Tarjeta({ id, imagen, nombre, precio, agregar }) {
+function Tarjeta({ id, imagen, nombre, precio, agregar, carrito = [] }) {
+  const estaEnCarrito = carrito.some(item => item.id === id)
+
   return (
     <div className="tarjeta">
       <figure>
@@ -9,9 +11,10 @@ function Tarjeta({ id, imagen, nombre, precio, agregar }) {
         <div className="precio">Bs {precio}</div>
         <button
           className="agregar"
-          onClick={() => agregar({ id, nombre, precio })}
+          onClick={() => agregar({ id, nombre, precio, imagen })}
+          style={{ backgroundColor: estaEnCarrito ? '#16a34a' : '' }}
         >
-          AGREGAR <i className="fa-solid fa-cart-shopping"></i>
+          {estaEnCarrito ? 'AGREGADO' : 'AGREGAR'} <i className={`fa-solid ${estaEnCarrito ? 'fa-check' : 'fa-cart-shopping'}`}></i>
         </button>
       </div>
     </div>

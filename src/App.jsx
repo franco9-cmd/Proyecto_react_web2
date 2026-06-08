@@ -26,6 +26,24 @@ function App() {
     })
   }
 
+  function eliminar(id) {
+    setCarrito(prev => prev.filter(item => item.id !== id))
+  }
+
+  function incrementar(id) {
+    setCarrito(prev => prev.map(item =>
+      item.id === id ? { ...item, cantidad: item.cantidad + 1 } : item
+    ))
+  }
+
+  function decrementar(id) {
+    setCarrito(prev =>
+      prev
+        .map(item => item.id === id ? { ...item, cantidad: item.cantidad - 1 } : item)
+        .filter(item => item.cantidad > 0)
+    )
+  }
+
   function vaciar() {
     setCarrito([])
   }
@@ -52,12 +70,15 @@ function App() {
         modalAbierto={modalAbierto}
         onCerrar={() => setModalAbierto(false)}
         vaciar={vaciar}
+        eliminar={eliminar}
+        incrementar={incrementar}
+        decrementar={decrementar}
         finalizar={finalizar}
       />
       <Routes>
-        <Route path="/" element={<Inicio agregar={agregar} />} />
+        <Route path="/" element={<Inicio agregar={agregar} carrito={carrito} />} />
         <Route path="/nosotros" element={<Nosotros />} />
-        <Route path="/tienda" element={<Tienda agregar={agregar} />} />
+        <Route path="/tienda" element={<Tienda agregar={agregar} carrito={carrito} />} />
         <Route path="/contactos" element={<Contactos />} />
       </Routes>
       <Footer />

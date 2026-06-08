@@ -1,4 +1,4 @@
-function CarritoModal({ carrito, acumular, modalAbierto, onCerrar, vaciar, finalizar }) {
+function CarritoModal({ carrito, acumular, modalAbierto, onCerrar, vaciar, eliminar, incrementar, decrementar, finalizar }) {
   return (
     <div className={`mi-carrito${modalAbierto ? ' active' : ''}`}>
       <div className="contenido-carrito">
@@ -18,22 +18,50 @@ function CarritoModal({ carrito, acumular, modalAbierto, onCerrar, vaciar, final
             <p>Añade productos para comenzar tu compra</p>
           </div>
         ) : (
-          <div className="contenido-modal" style={{ opacity: 1, overflowY: 'auto' }}>
+          <div style={{ overflowY: 'auto', flex: 1, padding: '10px' }}>
             {carrito.map((item) => (
               <div
                 key={item.id}
                 style={{
                   display: 'flex',
-                  justifyContent: 'space-between',
-                  padding: '8px 0',
-                  borderBottom: '1px solid #eee'
+                  alignItems: 'center',
+                  gap: '12px',
+                  padding: '10px',
+                  marginBottom: '8px',
+                  borderRadius: '8px',
+                  boxShadow: '0 1px 6px rgba(0,0,0,0.12)',
+                  backgroundColor: '#fff'
                 }}
               >
-                <span style={{ flex: 1 }}>{item.nombre}</span>
-                <span style={{ margin: '0 10px' }}>x{item.cantidad}</span>
-                <span style={{ fontWeight: 'bold', color: 'brown' }}>
-                  Bs {item.precio * item.cantidad}
-                </span>
+                <img
+                  src={item.imagen}
+                  alt={item.nombre}
+                  style={{ width: '65px', height: '65px', objectFit: 'cover', borderRadius: '6px', flexShrink: 0 }}
+                />
+                <div style={{ flex: 1 }}>
+                  <p style={{ margin: 0, fontWeight: 'bold', fontSize: '14px', color: '#4f2d34' }}>{item.nombre}</p>
+                  <p style={{ margin: '4px 0 0', fontSize: '13px', color: 'brown', fontWeight: 'bold' }}>
+                    Bs {item.precio * item.cantidad}
+                  </p>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '6px' }}>
+                    <button
+                      onClick={() => decrementar(item.id)}
+                      style={{ width: '26px', height: '26px', borderRadius: '50%', border: '1px solid #ccc', background: '#f5f5f5', cursor: 'pointer', fontWeight: 'bold', fontSize: '16px', lineHeight: 1 }}
+                    >−</button>
+                    <span style={{ fontWeight: 'bold', minWidth: '16px', textAlign: 'center' }}>{item.cantidad}</span>
+                    <button
+                      onClick={() => incrementar(item.id)}
+                      style={{ width: '26px', height: '26px', borderRadius: '50%', border: '1px solid #ccc', background: '#f5f5f5', cursor: 'pointer', fontWeight: 'bold', fontSize: '16px', lineHeight: 1 }}
+                    >+</button>
+                  </div>
+                </div>
+                <button
+                  onClick={() => eliminar(item.id)}
+                  style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#aaa', fontSize: '16px', padding: '0', alignSelf: 'flex-start' }}
+                  title="Eliminar"
+                >
+                  <i className="fa-solid fa-trash"></i>
+                </button>
               </div>
             ))}
           </div>
